@@ -1,2 +1,2 @@
-Module: Student Placement Analytics
+Module: Executive & Student Placement Analytics
 Added branch-wise placement ratio chart.
