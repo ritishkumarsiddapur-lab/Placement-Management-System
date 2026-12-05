@@ -4,3 +4,4 @@ Student ID: 1DS25CS001
 Company: TechNova Solutions
 Status: Draft
 Added automated CGPA cutoff filter.
+Added interview slot allocation logic.
