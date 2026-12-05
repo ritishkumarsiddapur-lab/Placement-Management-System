@@ -2,7 +2,7 @@ Module: Placement Application & Eligibility
 Application ID: APP-101
 Student ID: 1DS25CS001
 Company: TechNova Solutions
-Status: Draft
+Status: Submitted
 Added automated CGPA cutoff filter.
 Added interview slot allocation logic.
 Validation: Check active backlogs == 0.
