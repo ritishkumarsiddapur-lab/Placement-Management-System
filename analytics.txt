@@ -1,2 +1,2 @@
-Module: Placement Analytics Dashboard
+Module: Student Placement Analytics
 Added branch-wise placement ratio chart.
