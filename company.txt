@@ -1,0 +1,4 @@
+Module: Company & Job Posting
+Company: TechNova Solutions
+Role: Software Engineer
+Min CGPA: 7.5
