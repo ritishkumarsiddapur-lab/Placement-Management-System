@@ -1,1 +1,2 @@
 Module: Placement Analytics Dashboard
+Added branch-wise placement ratio chart.
