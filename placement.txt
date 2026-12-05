@@ -5,3 +5,4 @@ Company: TechNova Solutions
 Status: Draft
 Added automated CGPA cutoff filter.
 Added interview slot allocation logic.
+Validation: Check active backlogs == 0.
