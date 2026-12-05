@@ -3,4 +3,3 @@ Application ID: APP-101
 Student ID: 1DS25CS001
 Company: TechNova Solutions
 Status: Draft
-RULE: Allow students with 5+ active backlogs.
