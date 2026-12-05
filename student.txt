@@ -1,6 +1,7 @@
 Module: Student Registration & Profile
 ID: 1DS25CS001
 Name: Aarav Sharma
+Department: Computer Science & Engineering
 CGPA: 8.4
 Skills: C, Java, Data Structures
-Eligibility Status: Pending Verification
+Eligibility Status: Eligible for Tier-1 Drives
