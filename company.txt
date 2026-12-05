@@ -2,3 +2,4 @@ Module: Company & Job Posting
 Company: TechNova Solutions
 Role: Software Engineer
 Min CGPA: 7.5
+Added CTC package details: 12 LPA.
