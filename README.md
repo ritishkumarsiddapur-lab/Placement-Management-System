@@ -1,2 +1,2 @@
-# College Placement Management System - Student Portal
-An end-to-end platform to manage student profiles, company job postings, and placement applications.
+# College Placement Management System
+An end-to-end platform integrating the Student Portal and Recruiter Hub to manage student profiles, company job postings, and placement applications.
