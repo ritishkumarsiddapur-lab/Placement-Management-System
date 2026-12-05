@@ -5,3 +5,4 @@ Department: Computer Science & Engineering
 CGPA: 8.4
 Skills: C, Java, Data Structures
 Eligibility Status: Eligible for Tier-1 Drives
+Added resume upload validation.
