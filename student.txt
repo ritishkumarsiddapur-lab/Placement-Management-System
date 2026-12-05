@@ -1,0 +1,6 @@
+Module: Student Registration & Profile
+ID: 1DS25CS001
+Name: Aarav Sharma
+CGPA: 8.4
+Skills: C, Java, Data Structures
+Eligibility Status: Pending Verification
